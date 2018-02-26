@@ -4,7 +4,7 @@
 
 This game  
 
-## The team members are:
+## Team Members:
 * Oriol Capdevila:
 
     Github Username - [OriolCS2](https://github.com/OriolCS2)
@@ -26,3 +26,11 @@ This game
     Github Username - [PolGannau](https://github.com/PolGannau)
 
     Role: QA 
+
+
+## INDEX:
+* General Analysis
+* Design
+* UI
+* Audio
+* Art
