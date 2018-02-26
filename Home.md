@@ -2,7 +2,7 @@
 
 ![](http://www.vgmuseum.com/end/neogeo/a/andro-2.png)
 
-This game takes place in a near future where the Earth has been attacked by a race of extraterrestials, and put the humankind in danger. Humans develope some spaceships to fight against and defeat the invasors.
+This game takes place in a near future where the Earth has been attacked by a race of extraterrestials, and put the humankind in danger. Humans develope some spaceships to fight against and defeat the invasors. The player taker control on a spaceship and has to defeat the enemies and the bosses to finish the game.
 
 ## Team Members:
 * Oriol Capdevila:
