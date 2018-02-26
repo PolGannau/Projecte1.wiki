@@ -1,6 +1,6 @@
 **Genere, similar games, market positioning**
 
-
+Andro Dunos is an arcade game and its genere is a shoot 'em up.  There are some games that are really similar such as X-Multiply, Last Resort, Salamander, Gradius... and so many more. 
 
 **History of the game**
 
