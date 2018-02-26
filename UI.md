@@ -1,1 +1,1 @@
-a
+###Workflow of menus: The first thing you see of this game is the demo that is played on the screen before you insert the coin (in arcade) to play so this is a point for attracting people to play the game, when you start to play and see the UI, the first thing that appears is the tutorial, and then you start to play with the launch of the spaceship. When you are in the game you can see the score marker and the highest score ever reached in the game. If you succed in all the game there is no "THE END" screen, the only thing that appears are the credits.
