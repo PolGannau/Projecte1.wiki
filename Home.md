@@ -1,1 +1,3 @@
-Welcome to the Projecte1 wiki!
+# ANDRO DUNOS
+![Andro Dunos Screenshot](https://www.google.es/imgres?imgurl=https%3A%2F%2Fr.mprd.se%2FMAME%2Fsnap%2Fandrodun.png&imgrefurl=https%3A%2F%2Fwww.emuparadise.me%2FNeo_Geo_ROMs%2FAndro_Dunos%2F119540&docid=npOnlILYgwc52M&tbnid=8glg7CWW5n1QDM%3A&vet=10ahUKEwi4j-XhusPZAhWLvxQKHRGKCUUQMwg9KAIwAg..i&w=320&h=224&bih=1074&biw=958&q=andro%20dunos&ved=0ahUKEwi4j-XhusPZAhWLvxQKHRGKCUUQMwg9KAIwAg&iact=mrc&uact=8)
+This game was developed by SNK and released on 1992.
