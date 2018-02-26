@@ -28,7 +28,8 @@ This game
     Role: QA 
 
 
-## INDEX:
+## Index:
+
 * [General Analysis](https://github.com/PolGannau/Projecte1/wiki/General-Analysis)
 * [Design](https://github.com/PolGannau/Projecte1/wiki/Design)
 * [UI](https://github.com/PolGannau/Projecte1/wiki/UI)
