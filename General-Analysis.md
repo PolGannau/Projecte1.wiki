@@ -1,1 +1,2 @@
-a
+**History of the game**
+Andro Dunos was developed by Visco Corporation who was a developing video games company. It was released in 1992 for the platform called Neo Geo that was created by SNK (Japanese video game hardware and software company).
