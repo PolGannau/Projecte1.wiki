@@ -37,4 +37,5 @@ This game takes place in a near future where the Earth has been attacked by a ra
 * [Art](https://github.com/PolGannau/Projecte1/wiki/Art)
 
 ## Team Photo:
+![](https://github.com/PolGannau/Projecte1/blob/master/Team%20photo.jpeg)
 
