@@ -16,6 +16,11 @@ It allows to increase the level of the weapon that coincides with his color.
 
 It allows to obtain one more life. 
 
+## Enemies
+
+### Stage 1
+
+
 
 ## Gameplay:
 The player plays the game basically shooting without stop and dodging every enemy shoot. In the game there are power ups that help the player to kill enemies and continue advancing in the game. There are also bosses, one at the end of every level. While is not necessary to kill the standard enemies to advance, it is obligatory to kill the boss of the level to go to the next one. In the game you have four possible gun types to use, every one useful in different situations or depending in the way that the player likes to play. The objective of the game is to aim the highest score and complete all the stages. The difficulty of the game is progressive, increasing in every level. 
