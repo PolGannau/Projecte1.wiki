@@ -1,5 +1,5 @@
 ## Audio of the game
 
-# Sound FX
+### Sound FX
 
-# Music
+### Music
