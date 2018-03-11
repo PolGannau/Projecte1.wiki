@@ -18,9 +18,23 @@ It allows to obtain one more life.
 
 ## Enemies
 
-### Stage 1
+The enemies in Andro Dunos can qualify according to his properties:
 
+### Ships:
 
+The ships are the most common enemy in the game. They have multiple colors and sizes, as well as different health and types of assaults. They are characterized for that they can move in any direction inside the screen. They are not obligatory enemies of destroying.
+
+### Turrets:
+
+These enemies are common and have different forms and weapon. They can be fixed in a point or can move only in an axis, horizontally or vertically. They are not obligatory enemies of destroying.
+
+### Mini-bosses:
+
+They are the least common enemies of the game because they do not appear in all the stages. They differ from the ships and the turrets because they are much bigger and have a more resistance. They are obligatory enemies of destroying.
+
+### Bosses
+
+They are the principal enemies of every stage. They are much bigger than our ship and have assaults much more problematic than all the rest enemies. They turn out to be just at the end of the stage and are the last enemy to winning before ending the level. They are obligatory of killing to be able to advance in the game.
 
 ## Gameplay:
 The player plays the game basically shooting without stop and dodging every enemy shoot. In the game there are power ups that help the player to kill enemies and continue advancing in the game. There are also bosses, one at the end of every level. While is not necessary to kill the standard enemies to advance, it is obligatory to kill the boss of the level to go to the next one. In the game you have four possible gun types to use, every one useful in different situations or depending in the way that the player likes to play. The objective of the game is to aim the highest score and complete all the stages. The difficulty of the game is progressive, increasing in every level. 
