@@ -40,7 +40,7 @@ The player plays the game basically shooting without stop and dodging every enem
 
 ### Types:
 
-Type? In Andro Dunos, the Type is a given arsenal: shot (Shot), bomb (Bomb), missile (Missile) and protection unit (Unit). There is a total of four different Types. Every parameter is represented by a rectangle. Initially only the shot is to the level 1, the rest that is in the level 0. As you gain bonuses, you will be able to increase every weapon up to the maximum level. To lose a life each of the weapon means to go down a level.
+Type In Andro Dunos, the Type is a given arsenal: shot (Shot), bomb (Bomb), missile (Missile) and protection unit (Unit). There is a total of four different Types. Every parameter is represented by a rectangle. Initially only the shot is to the level 1, the rest that is in the level 0. As you gain bonuses, you will be able to increase every weapon up to the maximum level. To lose a life each of the weapon means to go down a level.
 
 ![](http://www.neogeospirit.com/images/androdunos_photo8.gif)
 
