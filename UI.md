@@ -17,8 +17,6 @@ First of all appears the name of the console, and the development company. After
 
 ![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun006.png)
 
-![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun007.png)
-
 ![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun009.png)
 
 ![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun010.png)
@@ -28,6 +26,8 @@ First of all appears the name of the console, and the development company. After
 ![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun012.png)
 
 ## HUD Analysis
+
+![](https://github.com/PolGannau/Projecte1/blob/master/Screenshots/androdun007.png)
 
 When you are playing Andro Dunos what you see is: _Your Score_ (the points that you gain while playing the game), _High Score_ (the best mark that the player has done in a game), _The players that play the game_ (1p or 2p), _The type of shot you have choosed_ and if you can do the _Ultimate attack_.
 
