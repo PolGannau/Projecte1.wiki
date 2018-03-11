@@ -3,6 +3,10 @@ Andro Dunos is an **arcade** side scroller game and its genere is a **shoot 'em 
 
 There are some games that are really similar such as **X-Multiply**, **Last Resort**, **Salamander**, **Gradius**... and more.
 
+![](https://hg101.kontek.net/xmultiply/xmultiply-8.png)
+
+_X-Multiply Screenshot_
+
 **Visco Games**, was released on 1992 for **Neo-Geo**. When it was released the genere of shoot 'em up, was really extended in the industry and, in spite of its marketing, it wasn't innovative as other games as the 3D which started appearing those years.
 
 ## Technical profile
