@@ -34,6 +34,7 @@ This game takes place in a near future where the Earth has been attacked by a ra
 
 ## Index
 
+* [Home](https://github.com/PolGannau/Projecte1/wiki)
 * [General Analysis](https://github.com/PolGannau/Projecte1/wiki/General-Analysis)
 * [Design](https://github.com/PolGannau/Projecte1/wiki/Design)
 * [UI](https://github.com/PolGannau/Projecte1/wiki/UI)
