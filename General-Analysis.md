@@ -13,7 +13,11 @@ Andro Dunos was released for a console created by **Neo-Geo** which specs are:
 * **RAM**: 84 KB
 * **Sound Card**: Yamaha YM2610 (15 channels and 8MHz clock)
 * **Screen**: 320 x 224 pixels with a 4:3 ratio. It accepted 380 sprites at a time, with almost a 60Hz screen refresh rate and over 65,000 colors.
-* **Controls**:
+* **Controls**: Played by one or two people with a 8 position joystick for each one including 4 buttons.
+
+![](http://24sevenpro.com/wp-content/uploads/2017/02/Neo-Geo-MVS-SNK.png)
+
+_Neo-Geo MVS_
 
 ## History of the game
 
