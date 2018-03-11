@@ -13,23 +13,23 @@ This game takes place in a near future where the Earth has been attacked by a ra
 
     Github Username: [_OriolCS2_](https://github.com/OriolCS2)
 
-    Role: _Management_
+    Role:  _Management_
 
 * **Hugo Limoso:**
 
     Github Username: [_Lipas98_](https://github.com/Lipas98)
 
-    Role: _Art/Design_
+    Role:  _Art/Design_
 * **Marc Rosell:**
 
     Github Username: [_MarcRosellH_](https://github.com/MarcRosellH)
 
-    Role: _Programmer_
+    Role:  _Programmer_
 * **Pol Gannau:**
 
     Github Username: [_PolGannau_](https://github.com/PolGannau)
 
-    Role: _QA_ 
+    Role:  _QA_ 
 
 
 ## Index
