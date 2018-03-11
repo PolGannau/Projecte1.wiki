@@ -1,4 +1,4 @@
-* [Home](https://github.com/PolGannau/Projecte1/wiki/Welcome-Page)
+* [Home](https://github.com/PolGannau/Projecte1/wiki/)
 * [General Analysis](https://github.com/PolGannau/Projecte1/wiki/General-Analysis)
 * [Design](https://github.com/PolGannau/Projecte1/wiki/Design)
 * [UI](https://github.com/PolGannau/Projecte1/wiki/UI)
