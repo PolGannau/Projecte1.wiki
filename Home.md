@@ -11,25 +11,25 @@ This game takes place in a near future where the Earth has been attacked by a ra
 ## Team Members
 * **Oriol Capdevila:**
 
-    Github Username - [OriolCS2](https://github.com/OriolCS2)
+    Github Username: [_OriolCS2_](https://github.com/OriolCS2)
 
-    Role: Management
+    Role: _Management_
 
 * **Hugo Limoso:**
 
-    Github Username - [Lipas98](https://github.com/Lipas98)
+    Github Username: [_Lipas98_](https://github.com/Lipas98)
 
-    Role: Art/Design
+    Role: _Art/Design_
 * **Marc Rosell:**
 
-    Github Username - [MarcRosellH](https://github.com/MarcRosellH)
+    Github Username: [_MarcRosellH_](https://github.com/MarcRosellH)
 
-    Role: Programmer
+    Role: _Programmer_
 * **Pol Gannau:**
 
-    Github Username - [PolGannau](https://github.com/PolGannau)
+    Github Username: [_PolGannau_](https://github.com/PolGannau)
 
-    Role: QA 
+    Role: _QA_ 
 
 
 ## Index
