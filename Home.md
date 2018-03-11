@@ -2,11 +2,13 @@
 ***
 # ANDRO DUNOS
 
-![](http://www.vgmuseum.com/end/neogeo/a/andro-2.png)
-
-_Andro Dunos Screenshot_
+![](https://webgames.host/uploads/2016/01/andro-dunos.jpg)
 
 This game takes place in a near future where the Earth has been attacked by a race of extraterrestials, and put the humankind in danger. Humans develope some spaceships to fight the invasors. The player takes the control of a spaceship in order to defeat the enemies and the bosses to finish the game.
+
+![](http://www.vgmuseum.com/end/neogeo/a/andro-2.png)
+
+_Andro Dunos in game screenshot_
 
 ## Team Members
 * **Oriol Capdevila:**
