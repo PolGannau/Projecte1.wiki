@@ -6,8 +6,17 @@ There are some games that are really similar such as **X-Multiply**, **Last Reso
 **Visco Games**, was released on 1992 for **Neo-Geo**. When it was released the genere of shoot 'em up, was really extended in the industry and, in spite of its marketing, it wasn't innovative as other games as the 3D which started appearing those years.
 
 ## Technical profile
-This game required at least 34 megas to run, the quality of the images is 304 x 224 pixels with 4096 colors and it worked at  fps
+
+Andro Dunos was released for a console created by **Neo-Geo** which specs are:
+* **CPU**: Motorola 680000 (16/32 bit processor runnning at a clockrate of 12MHz)
+* **CoProcessor**: 8-bit Zilog-80A
+* **RAM**: 84 KB
+* **Sound Card**: Yamaha YM2610 (15 channels and 8MHz clock)
+* **Screen**: 320 x 224 pixels with a 4:3 ratio. It accepted 380 sprites at a time, with almost a 60Hz screen refresh rate and over 65,000 colors.
+* **Controls**:
+
 ## History of the game
+
 Andro Dunos was developed by Visco Corporation who was a developing video games company. It was released by SNK (Japanese video game hardware and software company) for arcades on June 15, 1992. After a month, it was released for tge Neo Geo on July 17, 1992.
 
 
