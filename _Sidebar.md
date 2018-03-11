@@ -1,0 +1,6 @@
+* [Welcome Page](https://github.com/PolGannau/Projecte1/wiki/Welcome-Page)
+* [General Analysis](https://github.com/PolGannau/Projecte1/wiki/General-Analysis)
+* [Design](https://github.com/PolGannau/Projecte1/wiki/Design)
+* [UI](https://github.com/PolGannau/Projecte1/wiki/UI)
+* [Audio](https://github.com/PolGannau/Projecte1/wiki/Audio)
+* [Art](https://github.com/PolGannau/Projecte1/wiki/Art)
