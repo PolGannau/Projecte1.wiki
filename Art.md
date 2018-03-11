@@ -1,5 +1,5 @@
 ## Mood analysis
-This game mood is sci-fi.
+The art of Andro Dunos is clearly a Science Fictin theme beacuse the art of the enemys and all the backgrounds and spaceships are similar to other game art in the science fiction themes.
 ## Sprites
 [All spritesheets](https://github.com/PolGannau/Projecte1/tree/master/Sprites)
 ## Level art 
