@@ -31,6 +31,6 @@ First of all appears the name of the console, and the development company. After
 
 When you are playing Andro Dunos what you see is: _Your Score_ (the points that you gain while playing the game), _High Score_ (the best mark that the player has done in a game), _The players that play the game_ (1p or 2p), _The type of shot you have choosed_ and if you can do the _Ultimate attack_.
 
-## Spreadsheet os all UI elements
+## Spritesheet and all UI elements
 
 This game has two plataforms to play it, one is the _Arcade_ and the other is the _NEO GEO_. The difference between this two types of consoles are basically the way you play it, in other words, the controlls. In the _Arcade_ mode, you have the joystick and some buttons on the console, and you play the game pulling and pressing the bar and buttons, while in the _NEO GEO_ you have the contoller to play the game, that in this case are very simillar, but not exactly the same, because in the _NEO GEO_ you can take the controller and play "wherever", while on the _Arcade_ the buttons and the bar are fixed to the console.
