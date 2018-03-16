@@ -17,11 +17,6 @@ _Andro Dunos in game screenshot_
 
     Role:  _Management_
 
-* **Hugo Limoso:**
-
-    Github Username: [_Lipas98_](https://github.com/Lipas98)
-
-    Role:  _Art/Design_
 * **Marc Rosell:**
 
     Github Username: [_MarcRosellH_](https://github.com/MarcRosellH)
